@@ -11,7 +11,8 @@ use google:input to search on google for input
 use password:account
 searches in password.txt for **account** and if finds it prints its password
 else asks a password to asign for **account**
-\n**NOTE: the passwords aren't encrypted.anyone can just open password.txt(at the actual moment)**
+
+**NOTE: the passwords aren't encrypted.anyone can just open password.txt(at the actual moment)**
 
 
 
