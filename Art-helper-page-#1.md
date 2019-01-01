@@ -5,7 +5,12 @@ Only for Windows because it is a bit of pain to translate all os.system  command
 If someone can help me by this I would be thankful.
 
 Current features:
-- google
+- **google**
 use google:input to search on google for input
+- **password keeper**
+use password:account
+searches in password.txt for **account** and if finds it prints its password
+else asks a password to asign for **account**
+
 
 
